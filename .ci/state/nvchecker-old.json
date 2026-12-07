@@ -2,10 +2,10 @@
   "version": 2,
   "data": {
     "go2tv-bin": {
-      "version": "2.9.0",
-      "gitref": "refs/tags/v2.9.0",
-      "url": "https://github.com/alexballas/go2tv/releases/tag/v2.9.0",
-      "creation_time": "2026-11-14T19:06:11Z"
+      "version": "2.10.0",
+      "gitref": "refs/tags/v2.10.0",
+      "url": "https://github.com/alexballas/go2tv/releases/tag/v2.10.0",
+      "creation_time": "2026-12-06T17:34:58Z"
     }
   }
 }
